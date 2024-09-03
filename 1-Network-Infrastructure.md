@@ -38,6 +38,8 @@
 1.2.j            Bidirectional Forwarding Detection  
 1.2.k            L3 MTU  
 
+### 1.2 Routing concepts
+
 ### 1.3 EIGRP
 1.3.a            Adjacencies  
 1.3.b            Best path selection  
