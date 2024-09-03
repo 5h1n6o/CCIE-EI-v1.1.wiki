@@ -20,23 +20,23 @@
 1.1.d.iv EtherChannel Misconfiguration Guard  
 1.1.d.v Identify Multi-chassis EtherChannel use cases  
 ### 1.1.e Spanning-Tree Protocol  
-1.1.e.i                PVST+, Rapid PVST+, MST  
-1.1.e.ii                Switch priority, port priority, tuning port/path cost, STP timers  
-1.1.e.iii                PortFast, BPDU guard, BPDU filter  
-1.1.e.iv                Loop guard, root guard  
+1.1.e.i PVST+, Rapid PVST+, MST  
+1.1.e.ii Switch priority, port priority, tuning port/path cost, STP timers  
+1.1.e.iii PortFast, BPDU guard, BPDU filter  
+1.1.e.iv Loop guard, root guard  
                 
-### 1.2 Routing concepts
-1.2.a            Administrative distance  
-1.2.b            Static routing (unicast, multicast)  
-1.2.c            Policy-based routing  
-1.2.d            VRF-Lite  
-1.2.e            VRF-aware routing with BGP, EIGRP, OSPF and static  
-1.2.f            Route leaking between VRFs using route maps and VASI  
-1.2.g            Route filtering with BGP, EIGRP, OSPF, and static  
-1.2.h            Redistribution between BGP, EIGRP, OSPF, and static  
-1.2.i            Routing protocol authentication  
-1.2.j            Bidirectional Forwarding Detection  
-1.2.k            L3 MTU  
+## 1.2 Routing concepts
+### 1.2.a  Administrative distance  
+### 1.2.b Static routing (unicast, multicast)  
+### 1.2.c Policy-based routing  
+### 1.2.d VRF-Lite  
+### 1.2.e VRF-aware routing with BGP, EIGRP, OSPF and static  
+### 1.2.f Route leaking between VRFs using route maps and VASI  
+### 1.2.g Route filtering with BGP, EIGRP, OSPF, and static  
+### 1.2.h Redistribution between BGP, EIGRP, OSPF, and static  
+### 1.2.i Routing protocol authentication  
+### 1.2.j Bidirectional Forwarding Detection  
+### 1.2.k L3 MTU  
 
 ### 1.3 EIGRP
 1.3.a            Adjacencies  
