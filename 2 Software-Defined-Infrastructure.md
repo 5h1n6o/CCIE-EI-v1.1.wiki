@@ -1,4 +1,3 @@
-## 2 Software Defined Infrastructure
 ### 2.1 Cisco SD Access
 2.1.a            Underlay  
 2.1.a.i            Manual    Manual  
